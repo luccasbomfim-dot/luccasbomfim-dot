@@ -24,7 +24,6 @@ Para segurança e transparência em projetos remotos:
 
 ### 📬 Contatos
 - 🌐 **Site / Orçamentos:** https://luccasbomfim-engenharia.netlify.app/
-- 💬 **WhatsApp:** [(21) 97628-2604](https://wa.me/5521976282604)
 - 📧 **E-mail:** luccas_bomfim@hotmail.com
 - 💼 **LinkedIn:** [linkedin.com/in/luccasobomfim](https://www.linkedin.com/in/luccasobomfim)
 - 📸 **Instagram:** [@lbomfim_1999](https://www.instagram.com/lbomfim_1999/)
